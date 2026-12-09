@@ -1,0 +1,333 @@
+item,dialogue,review_sentences,reply,appropriateness,aspect_accuracy,sentiment_accuracy,fulfilled,comment
+1,"User: Hi, I need a 4 star guesthouse hotel please.
+Service: I have 21 4 star places, can you tell me what area you would like to be in?
+User: The North part of town, please.
+Service: There are quite a few.  If you'd like a cheap alternative, I can recommend Worth House, on Chesterton Road. Or for a moderate rate, Kirkwood House is next door.
+User: Which of these places offers a good view from the room?","I was deeply impressed by the sea view in front of the hotel, which was great and magnificent.
+But the best was the great view.
+The view was stunning and so much better than I even expected.
+It was just incredible!","Several reviews highlight that Kirkwood House offers a stunning sea view from its large and comfortable room, while other places also mention a good view.",4,4,5,yes,
+2,"User: Yes, I am a looking for a train. Can you help me?
+Service: Yes, I would be happy to. Let me get your information. What is your destination?
+User: I am coming from Bishops Stortford heading into Cambridge.
+Service: What day do you want to travel?
+User: Tuesday, after 12:45 please
+Service: There are 6 trains, do you have an arrival time?
+User: No, but I would prefer to leave after 12:45.
+Service: Sounds good! Train TR8266 leaves at 13:29 putting you in cambridge at 14:07. Would you like me to book seats?
+User: Yes, make a booking for 2 people.
+Service: You have 2 seats reserved on TR8266, ref# AZVRQ5NW. The total fee is 20.2 GBP, which you can pay at the station.
+User: I'm also looking for a place to dine that serves Thai food.
+Service: Would you like to eat on the west or center of town?
+User: I do not have a preference as to which side of town the restaurant is on.
+Service: I have 2 options availbable:  Sala Thong and Bangkok City.  Does either one sound good to your?
+User: Thank you! Is one of them an expensive restaurant?
+Service: They are both expensive. Would you like to book a table?
+User: Which one has high quality Thai Fried Rice?","Sala Thong has some of the best Thai food in the area.
+Authentic flavors that reminded me of my trip to Thailand years ago.
+The decor inside the restaurant was drab, but the food and service more than made up for it.
+Overall, the food and drink were only okay, sadly.
+Between us we ordered the Thai Fried Rice, Green Curry, Red Curry, and Tom Kha Kai, all of which were excellent, affordable and came in large portion sizes.","Thai Fried Rice is highly recommended at Sala Thong, with several reviewers praising its quality and affordability. Bangkok City is also noted for its Thai cuisine, but Sala Thong is specifically highlighted for its excellent Thai Fried Rice.",5,5,4,yes,
+3,"User: Please find a cheap restaurant in the east part of town.
+Service: The Missing Sock is a cheap restaurant in the east part of town.  Would you like their location?
+User: Does it have a good atmosphere?","At the very least the place had a great vibe with good music so the atmosphere felt right.
+The food was of good quality and affordable prices and had a various vegetarian option, i really like the atmosphere","The atmosphere at The Missing Sock is described as ""great"" by some reviewers and ""mediocre"" or ""poor"" by others.",5,2,2,no,
+4,"User: I am looking for a north indian food restaurant in the town centre.
+Service: I'm sorry, there are no North Indian restaurants in the centre area. Would you like to check a different area?
+User: What about expensive restaurants?
+Service: Unfortunately there are no expensive North Indian restaurants.
+User: What about a restaurant that serves just indian food?
+Service: How does the Curry Garden sound?
+User: Do they have lots of soft drink options available?",I wish there was some nice drinks to complement the meal but there were only limited non alcoholic drink options.,"Reviews indicate that soft drink options vary, with some noting a variety and others mentioning limited choices. One review noted the prices were affordable for the portion size, while another mentioned limited non-alcoholic drink options.",4,2,2,no,
+5,"User: Yes, I am a looking for a train. Can you help me?
+Service: Yes, I would be happy to. Let me get your information. What is your destination?
+User: I am coming from Bishops Stortford heading into Cambridge.
+Service: What day do you want to travel?
+User: Tuesday, after 12:45 please
+Service: There are 6 trains, do you have an arrival time?
+User: No, but I would prefer to leave after 12:45.
+Service: Sounds good! Train TR8266 leaves at 13:29 putting you in cambridge at 14:07. Would you like me to book seats?
+User: Yes, make a booking for 2 people.
+Service: You have 2 seats reserved on TR8266, ref# AZVRQ5NW. The total fee is 20.2 GBP, which you can pay at the station.
+User: I'm also looking for a place to dine that serves Thai food.
+Service: Would you like to eat on the west or center of town?
+User: I do not have a preference as to which side of town the restaurant is on.
+Service: I have 2 options availbable:  Sala Thong and Bangkok City.  Does either one sound good to your?
+User: Thank you! Is one of them an expensive restaurant?
+Service: They are both expensive. Would you like to book a table?
+User: Which one has high quality Thai Fried Rice?","Sala Thong has some of the best Thai food in the area.
+Authentic flavors that reminded me of my trip to Thailand years ago.
+The decor inside the restaurant was drab, but the food and service more than made up for it.
+Overall, the food and drink were only okay, sadly.
+Between us we ordered the Thai Fried Rice, Green Curry, Red Curry, and Tom Kha Kai, all of which were excellent, affordable and came in large portion sizes.","Several reviews highlight that Sala Thong is praised for its high quality Thai Fried Rice, with some calling it ""incredible"" and ""authentic."" However, others find it ""not very good."" Bangkok City is also noted for its Thai cuisine, but the review about its Fried Rice is less specific.",4,3,4,yes,
+6,"User: I'm looking for a train leaving Cambridge traveling to Kings Lynn.
+Service: What day will you be traveling.
+User: I will be traveling on Wednesday and it needs to leave after 15:15 if possible.
+Service: TR8890 leaves at 16:11, would that work for you?
+User: Yes, that would be great. Can you book that for me for 5 people and be sure and give me the reference number?
+Service: I've reserved 5 train tickets for you on the TR8890. Reference number is R0XHVN6M, and your total due is 49 GBP, which is payable at the station. Need anything else?
+User: I also need a place to a place to stay in the moderate price range with free wifi.
+Service: Would you prefer a hotel or a guesthouse?
+User: It doesn't really matter, but I'd like it to have a 4-star rating, please.
+Service: There are 11 places fitting your needs in the east, north and south of town. Do you have a preference?
+User: Please pick one that has free parking.
+Service: How about the Acorn Guest house? It is rated 4 stars and is on the north side of town. They offer free parking and internet.
+User: Do they have strong water pressure, especially in the showers?","The water pressure wasn't anything to write home about either.
+It was pretty low and it was hard to get use to.","Reviews mention water pressure, with some noting it was ""pretty low"" or ""hard to get used to,"" while others found it ""good"" or ""super fast."" The Acorn Guest House is mentioned for its fast Wi-Fi but does not specifically mention water pressure. The reviews do not consistently agree on the strength of water pressure in the showers.",2,2,2,no,
+7,"User: Hi, I need a 4 star guesthouse hotel please.
+Service: I have 21 4 star places, can you tell me what area you would like to be in?
+User: The North part of town, please.
+Service: There are quite a few.  If you'd like a cheap alternative, I can recommend Worth House, on Chesterton Road. Or for a moderate rate, Kirkwood House is next door.
+User: Which of these places offers a good view from the room?","I was deeply impressed by the sea view in front of the hotel, which was great and magnificent.
+But the best was the great view.
+The view was stunning and so much better than I even expected.
+It was just incredible!","Several reviews mention a good view from the room, including the Kirkwood House, which is noted for its stunning sea view. Other reviews also highlight views from the windows, though some noted the view was not as expected and the room was not very accessible.",4,3,3,no,
+8,"User: I'm looking for a Japanese restaurant in the north of the centre.
+Service: There are no matching options for japanese restaurants in the north, can I lookup something else?
+User: Sure, can you try Asian Oriental?
+Service: I have one that is called Saigon City. It's more expensive and located in the north. Can I make a reservation for you?
+User: Can i get the address and price range?
+Service: The address is 169 High Street Chesterton Chesterton and the price range is fairly expensive. Would you like to make reservations?
+User: Does it have interesting views?","The restaurant had a beautiful view from the window of a nice part of town.
+The view from our table was pretty disappointing, we couldn't see anything except all the other diners.
+The food was of good quality , you had a nice view but i didn't like the food portion
+We got seated extremely quickly and were given an amazing view of the cities skyline while we ordered and ate.","Reviews mention both positive and negative views, with some praising the view as ""amazing"" and others expressing disappointment. The overall sentiment is mixed.",4,4,4,yes,
+9,"User: I need a place to dine on crossover food. It should be in the centre
+Service: There are no restaurants that serve crossover food. Is there a different tyoe of food we can search for?
+User: what about african food?
+Service: There is one called Bedouin.  Would you like a reservation?
+User: Is it in a convenient and accessible location?","Being nearby, it's not in the best location, since it's in a not so busy town.","Reviews of Bedouin mention that it is in a not-so-busy town or nearby and convenient, but there is no consistent agreement on its accessibility or convenience.",3,3,4,yes,
+10,"User: Is there a cheap restaurant in the north part of town?
+Service: May I suggest Royal Spice, a cheap Indian restaurant in the north?
+User: Is there anything else?
+Service: Da Vinci Pizzeria is a cheap italian restraunt in the north area of town.
+User: What is the address and phone number?
+Service: Da Vinci Pizzeria is at 20 Milton Road Chesterton, and their phone number is 01223 351707.
+User: Do they have a good portion of foods here?","Serving portions at this place is plentiful and prices are not too steep.
+The food was of good quality ,service and portion, you had a nice view but i didn't like Mediocre location
+It always makes me sad when an authentic Italian restaurant offers small portion sizes, because I associate this style of cuisine with generosity - but you simply won't find that here at Da Vinci Pizzeria.
+But the portion sizes are much too small for the cost, so I just can't recommend this restaurant as a good value for what you'll pay to dine there.
+The plates were a good size portion and very affordable price not to mention the food which was delicious.","Portions are generally considered adequate and generous, with some reviewers noting they are not too steep, while others find them too small for the cost. Overall, the reviews suggest the portions are good but not excessively large.",4,4,4,yes,
+11,"User: Can you help me find a train departing from cambridge going to stevenage?
+Service: What day would you like to leave?
+User: I would like to leave after 16:15 on tuesday.
+Service: I have a train that laeves at 17:21. Will that do?
+User: there is none that leaves earlier? how much will that one cost me?
+Service: There is no earlier train. The price is 12.80 pounds.
+User: Okay thank you. Could you help me find a guesthouse in the centre to stay at?
+Service: I have 2 guesthouses in the center. They're both cheap, but the 4-star Alexander B&B is by far the better choice. Would you like to book a room?
+User: I need one in the expensive price range that includes free parking.
+Service: I'm sorry we don't have an expensive guesthouse in the centre area. Would you like to try some different criteria?
+User: Ok, well do you mind trying to see if there is a hotel that matches my other requests.
+Service: I recommend University Arms hotel. I meets your criteria. Would you like me to book you a room?
+User: does it have a nice view","Staying at this place was great, as I was able to enjoy the view with my girlfriend.
+The view from my room was really picturesque, and the bed offered a really comfortable night of sleep.
+The positives are that the location was great and so was the view.","Several reviews mention that the view from the room was picturesque, and the bed offered a comfortable night of sleep. The place is also described as kid-friendly and having a nice clean bathroom.",4,4,5,yes,
+12,"User: Howdy, I'm looking for a British restaurant for breakfast.
+Service: There are several British restaurants available. Would you prefer a moderate or expensive price range?
+User: Moderate price range please.
+Service: Five restaurants match your criteria. Four are in Centre area and one is in the West. Which area would you prefer?
+User: I would like the Center of town please.
+Service: How about The Copper Kettle?
+User: Is it in a nice location?","I liked that it was located in a location that was easy to get to, pretty central to all of our houses.
+The location was not good though, we weren't near anything downtown or our house.
+The atmosphere was enjoyable and the restaurant was located in a nice area.
+It took us awhile to get to the bar due to the fact that it is a little off the beaten path.","The Copper Kettle is located in a nice area, with many customers finding it convenient and visible. However, some mention it is a bit off the beaten path, which can make it harder to reach.",5,4,4,yes,
+13,"User: I'm looking for a train leaving Cambridge traveling to Kings Lynn.
+Service: What day will you be traveling.
+User: I will be traveling on Wednesday and it needs to leave after 15:15 if possible.
+Service: TR8890 leaves at 16:11, would that work for you?
+User: Yes, that would be great. Can you book that for me for 5 people and be sure and give me the reference number?
+Service: I've reserved 5 train tickets for you on the TR8890. Reference number is R0XHVN6M, and your total due is 49 GBP, which is payable at the station. Need anything else?
+User: I also need a place to a place to stay in the moderate price range with free wifi.
+Service: Would you prefer a hotel or a guesthouse?
+User: It doesn't really matter, but I'd like it to have a 4-star rating, please.
+Service: There are 11 places fitting your needs in the east, north and south of town. Do you have a preference?
+User: Please pick one that has free parking.
+Service: How about the Acorn Guest house? It is rated 4 stars and is on the north side of town. They offer free parking and internet.
+User: Do they have strong water pressure, especially in the showers?","The water pressure wasn't anything to write home about either.
+It was pretty low and it was hard to get use to.","Unfortunately, there is no mention of water pressure or shower quality in the reviews for the Acorn Guest house. Would you like me to check if there's any other information about the facility that might be relevant?",5,1,1,no,
+14,"User: I want to find out about expensive restaurants in the centre.
+Service: There are 33. What kind of cuisine would you like?
+User: Expensive and in the cetre of town and I need you to book it for 6 at 20:00 on Wednesday
+Service: The price range is not cuisine. What kind of food do you like?
+User: I do not care about the kind of food. Surprise me.
+Service: Booking was successful. The table will be reserved for 15 minutes.
+Reference number is : F6AK4P82.
+User: Get me a hotel in the same area with the same price range for 5 staying for 2 nights, with a taxi that arrives at the restaurant by the booked time
+Service: How does the gonville hotel sound to you?
+User: Is the water pressure in the hotel strong?","The water pressure, however, sucked.
+It was trickling and slow.
+They need to get better water pressure for sure.","The reviews mention that water pressure in the hotel is a concern, with some noting it as a downside and others suggesting it needs improvement. However, there is no direct mention of the water pressure being strong or weak in the reviews.",2,3,3,no,
+15,"User: I am looking for a north indian food restaurant in the town centre.
+Service: I'm sorry, there are no North Indian restaurants in the centre area. Would you like to check a different area?
+User: What about expensive restaurants?
+Service: Unfortunately there are no expensive North Indian restaurants.
+User: What about a restaurant that serves just indian food?
+Service: How does the Curry Garden sound?
+User: Do they have lots of soft drink options available?",I wish there was some nice drinks to complement the meal but there were only limited non alcoholic drink options.,"Curry Garden has a good selection of soft drinks with many options, including ""lots of drinks to choose from"" and ""nice drinks."" However, one review mentioned that non-alcoholic drink options are limited.",5,2,2,no,
+16,"User: Is there a cheap restaurant in the north part of town?
+Service: May I suggest Royal Spice, a cheap Indian restaurant in the north?
+User: Is there anything else?
+Service: Da Vinci Pizzeria is a cheap italian restraunt in the north area of town.
+User: What is the address and phone number?
+Service: Da Vinci Pizzeria is at 20 Milton Road Chesterton, and their phone number is 01223 351707.
+User: Do they have a good portion of foods here?","Serving portions at this place is plentiful and prices are not too steep.
+The food was of good quality ,service and portion, you had a nice view but i didn't like Mediocre location
+It always makes me sad when an authentic Italian restaurant offers small portion sizes, because I associate this style of cuisine with generosity - but you simply won't find that here at Da Vinci Pizzeria.
+But the portion sizes are much too small for the cost, so I just can't recommend this restaurant as a good value for what you'll pay to dine there.
+The plates were a good size portion and very affordable price not to mention the food which was delicious.","Portions at Da Vinci Pizzeria are described as plentiful and affordable by some reviewers, but others find them too small for the cost. Overall, there is mixed feedback on portion sizes.",5,5,5,yes,
+17,"User: I need information about places to stay that have a 4-star rating and offer free wifi.
+Service: There are many options available for you. In what area would you like to be located?
+User: I  don't mind the area.
+Service: I recommend the Allenbell guesthouse. It's 4 stars, but cheap!
+User: Are there pleasant sights in the area?","Even with the great view, I doubt we'd stay here again because of the staff, to be honest.
+The first thing I noticed when we walked in was the amazing view.
+It was even better than in the pictures.
+The cost was reasonable and a good value at $510 for a king-size bed, desk, table, and balcony overlooking a scenic view.","Reviews mention that Allenbell is near pleasant sights and public transportation, but some also note the location was not very pleasant, such as being ""mediocre"" or ""not enjoyable."" The overall experience is mixed, with praise for convenience and criticism for the location.",4,2,2,no,
+18,"User: I want to find out about expensive restaurants in the centre.
+Service: There are 33. What kind of cuisine would you like?
+User: Expensive and in the cetre of town and I need you to book it for 6 at 20:00 on Wednesday
+Service: The price range is not cuisine. What kind of food do you like?
+User: I do not care about the kind of food. Surprise me.
+Service: Booking was successful. The table will be reserved for 15 minutes.
+Reference number is : F6AK4P82.
+User: Get me a hotel in the same area with the same price range for 5 staying for 2 nights, with a taxi that arrives at the restaurant by the booked time
+Service: How does the gonville hotel sound to you?
+User: Is the water pressure in the hotel strong?","The water pressure, however, sucked.
+It was trickling and slow.
+They need to get better water pressure for sure.","The reviews mention that the water pressure in the hotel is sometimes described as ""sucking"" and ""trickling and slow,"" while others find it ""good"" and ""super clean."" There is no consistent agreement, but some guests noted it as a concern.",4,3,2,no,
+19,"User: I need a place to dine on crossover food. It should be in the centre
+Service: There are no restaurants that serve crossover food. Is there a different tyoe of food we can search for?
+User: what about african food?
+Service: There is one called Bedouin.  Would you like a reservation?
+User: Is it in a convenient and accessible location?","Being nearby, it's not in the best location, since it's in a not so busy town.","Reviews indicate Bedouin is reasonably located but not necessarily the most accessible. Some note it is in a busy area, while one review mentions it is in a ""not so busy town.""",4,3,3,no,
+20,"User: Howdy, I'm looking for a British restaurant for breakfast.
+Service: There are several British restaurants available. Would you prefer a moderate or expensive price range?
+User: Moderate price range please.
+Service: Five restaurants match your criteria. Four are in Centre area and one is in the West. Which area would you prefer?
+User: I would like the Center of town please.
+Service: How about The Copper Kettle?
+User: Is it in a nice location?","I liked that it was located in a location that was easy to get to, pretty central to all of our houses.
+The location was not good though, we weren't near anything downtown or our house.
+The atmosphere was enjoyable and the restaurant was located in a nice area.
+It took us awhile to get to the bar due to the fact that it is a little off the beaten path.","The Copper Kettle is located in a nice area, central to all of their houses and easy to get to. However, one review mentioned that the location was not good, as it was not near anything downtown.",4,5,4,yes,
+21,"User: I am looking for information on train schedules. i need a train that leaves after 11:00 to Cambridge.
+Service: There are 973 trains that meet your needs. What is your departure station and what day are you traveling?
+User: I will be departing from London Kings Cross and want to leave on Monday.
+Service: There is a Train, TR572 that departs from london kings cross Monday at 11:17
+User: Perfect.  I'd like to be on that train.  TR572, is that the train ID?
+Service: No, sorry. The train id is TR5720. That is the london kings cross to cambridge on monday at 11:17.
+User: Ok, great thanks. Could you also give me information on a restaurant called la mimosa?
+Service: La Mimosa is an expensive Mediterranean place in the centre. Would you like me to book this for you?
+User: Are they highly rated with large food portions?","The food was really small.
+The food was of good quality and there was good vegetarian option but i you had overpriced your food and it was of Small portion
+The servings could be bigger for the price but we enjoyed our food well enough.
+What did disappoint though, was the small portion sizes.
+The food was fresh and tasteful, and served with generous portions.
+If only it was bigger, it would be amazing.","Reviews of La Mimosa highlight good food quality and large portions, but some note the price and portion size are slightly small. The food is described as fresh and tasteful with generous portions.",3,2,2,no,
+22,"User: I'd like a train from Birmingham New Street that will arrive by 12:45, please.
+Service: What is your destination and what day would you like to leave?
+User: I am coming to cambidge on friday.
+Service: Great.  There are four trains available with departure times every hour starting at 05:40 until 09:40.  Would you like to book a ticket on one of them?
+User: Yes please, I need 6 tickets and a reference number for my purchase when you are done.  Thanks!
+Service: You are successfully booked for 4 ticket with a total fee of 450.6 GBP that is payable at the station and the reference number is : 5JAC9295. May i help you with something else? If not have an awesome day.
+User: I am also looking for a hotel. I think it is called Kirkwood House.
+Service: Yes I've found the kirkwood house at 172 chesterton road. Would you like me to make a reservation?
+User: Is this place quiet?","However, hotel was very noisy, which was a huge distraction to an otherwise good room.
+Sometimes my kids make noise but we could hear noise from other room and TVs so I did not really worry about it.
+If you want a quiet hotel, this one would be a pass because the outside was pretty noisy.","Reviews of Kirkwood House vary: some say it is quiet with a neat bathroom, while others mention it can be noisy. Let me know if you need more details.",5,2,2,no,
+23,"User: I'm looking for a Japanese restaurant in the north of the centre.
+Service: There are no matching options for japanese restaurants in the north, can I lookup something else?
+User: Sure, can you try Asian Oriental?
+Service: I have one that is called Saigon City. It's more expensive and located in the north. Can I make a reservation for you?
+User: Can i get the address and price range?
+Service: The address is 169 High Street Chesterton Chesterton and the price range is fairly expensive. Would you like to make reservations?
+User: Does it have interesting views?","The restaurant had a beautiful view from the window of a nice part of town.
+The view from our table was pretty disappointing, we couldn't see anything except all the other diners.
+The food was of good quality , you had a nice view but i didn't like the food portion
+We got seated extremely quickly and were given an amazing view of the cities skyline while we ordered and ate.","The views at Saigon City are mixed: some reviewers found the view beautiful from the window, while others were disappointed and couldn't see anything except other diners. Would you like more details about the restaurant?",5,5,4,yes,
+24,"User: I need information about places to stay that have a 4-star rating and offer free wifi.
+Service: There are many options available for you. In what area would you like to be located?
+User: I  don't mind the area.
+Service: I recommend the Allenbell guesthouse. It's 4 stars, but cheap!
+User: Are there pleasant sights in the area?","Even with the great view, I doubt we'd stay here again because of the staff, to be honest.
+The first thing I noticed when we walked in was the amazing view.
+It was even better than in the pictures.
+The cost was reasonable and a good value at $510 for a king-size bed, desk, table, and balcony overlooking a scenic view.","Unfortunately, there are no reviews mentioning pleasant sights in the area. Would you like me to suggest other options based on different criteria?",5,1,1,no,
+25,"User: I am looking for a place to stay
+Service: There are are lots of options. Is there a particular side of town you would like to stay in?
+User: I'm looking for something moderately priced in the west.
+Service: Hobsons House is exactly what you're looking for. Would you like me to book it for you?
+User: Are they 4 star rated by chance?
+Service: I am sorry I have no listings for any with 4 stars.
+User: That's okay. Can you look for one that is expensive?
+Service: the huntingdon marriot hotel is great!
+User: Sounds good. Can you book for Wednesday for 1 person, 4 nights?
+Service: The booking was successful, your reference number is N7L47L69.
+User: I also need a restaurant that serves venetian food, in the expensive range.
+Service: I'm sorry, I can't find any restaurants matching your request. Would you like to try for a different type of cuisine perhaps?
+User: OK, then please try Italian restaurants.
+Service: I have the caffee uno located in the centre.
+User: I want a restaurant with good atmosphere and ambiance.","My family and I also had a great night just talking since the view was nice and the atmosphere was pleasant.
+The restaurant does have a great view, so that helped provide some romantic ambiance, and the outdoor dining option was great because it gave us some privacy away from the crowd.","The Caffe Uno is praised for its great view and outdoor dining options, which contribute to a good atmosphere and ambiance. However, some reviews mention that the service is described as mediocre.",5,4,3,yes,
+26,"User: I am looking for information on train schedules. i need a train that leaves after 11:00 to Cambridge.
+Service: There are 973 trains that meet your needs. What is your departure station and what day are you traveling?
+User: I will be departing from London Kings Cross and want to leave on Monday.
+Service: There is a Train, TR572 that departs from london kings cross Monday at 11:17
+User: Perfect.  I'd like to be on that train.  TR572, is that the train ID?
+Service: No, sorry. The train id is TR5720. That is the london kings cross to cambridge on monday at 11:17.
+User: Ok, great thanks. Could you also give me information on a restaurant called la mimosa?
+Service: La Mimosa is an expensive Mediterranean place in the centre. Would you like me to book this for you?
+User: Are they highly rated with large food portions?","The food was really small.
+The food was of good quality and there was good vegetarian option but i you had overpriced your food and it was of Small portion
+The servings could be bigger for the price but we enjoyed our food well enough.
+What did disappoint though, was the small portion sizes.
+The food was fresh and tasteful, and served with generous portions.
+If only it was bigger, it would be amazing.","Several reviewers praised La Mimosa for its good food quality and large portions, but some noted the food can be overpriced and the portions are small. The reviews also mention the authenticity of the food and variety of options, though there is a mix of opinions on portion sizes.",4,3,2,no,
+27,"User: I'd like a train from Birmingham New Street that will arrive by 12:45, please.
+Service: What is your destination and what day would you like to leave?
+User: I am coming to cambidge on friday.
+Service: Great.  There are four trains available with departure times every hour starting at 05:40 until 09:40.  Would you like to book a ticket on one of them?
+User: Yes please, I need 6 tickets and a reference number for my purchase when you are done.  Thanks!
+Service: You are successfully booked for 4 ticket with a total fee of 450.6 GBP that is payable at the station and the reference number is : 5JAC9295. May i help you with something else? If not have an awesome day.
+User: I am also looking for a hotel. I think it is called Kirkwood House.
+Service: Yes I've found the kirkwood house at 172 chesterton road. Would you like me to make a reservation?
+User: Is this place quiet?","However, hotel was very noisy, which was a huge distraction to an otherwise good room.
+Sometimes my kids make noise but we could hear noise from other room and TVs so I did not really worry about it.
+If you want a quiet hotel, this one would be a pass because the outside was pretty noisy.","Several reviewers found the Kirkwood House quiet and peaceful, especially the sea view and clean bathroom. However, others noted that the outside was noisy and the room was not very accessible. Overall, there is a mix of opinions on the quietness of the place.",3,2,2,no,
+28,"User: Can you help me find a train departing from cambridge going to stevenage?
+Service: What day would you like to leave?
+User: I would like to leave after 16:15 on tuesday.
+Service: I have a train that laeves at 17:21. Will that do?
+User: there is none that leaves earlier? how much will that one cost me?
+Service: There is no earlier train. The price is 12.80 pounds.
+User: Okay thank you. Could you help me find a guesthouse in the centre to stay at?
+Service: I have 2 guesthouses in the center. They're both cheap, but the 4-star Alexander B&B is by far the better choice. Would you like to book a room?
+User: I need one in the expensive price range that includes free parking.
+Service: I'm sorry we don't have an expensive guesthouse in the centre area. Would you like to try some different criteria?
+User: Ok, well do you mind trying to see if there is a hotel that matches my other requests.
+Service: I recommend University Arms hotel. I meets your criteria. Would you like me to book you a room?
+User: does it have a nice view","Staying at this place was great, as I was able to enjoy the view with my girlfriend.
+The view from my room was really picturesque, and the bed offered a really comfortable night of sleep.
+The positives are that the location was great and so was the view.","The University Arms Hotel is praised for its nice view, with several reviews highlighting the scenic view and comfortable accommodations.",5,5,5,yes,
+29,"User: I am looking for a place to stay
+Service: There are are lots of options. Is there a particular side of town you would like to stay in?
+User: I'm looking for something moderately priced in the west.
+Service: Hobsons House is exactly what you're looking for. Would you like me to book it for you?
+User: Are they 4 star rated by chance?
+Service: I am sorry I have no listings for any with 4 stars.
+User: That's okay. Can you look for one that is expensive?
+Service: the huntingdon marriot hotel is great!
+User: Sounds good. Can you book for Wednesday for 1 person, 4 nights?
+Service: The booking was successful, your reference number is N7L47L69.
+User: I also need a restaurant that serves venetian food, in the expensive range.
+Service: I'm sorry, I can't find any restaurants matching your request. Would you like to try for a different type of cuisine perhaps?
+User: OK, then please try Italian restaurants.
+Service: I have the caffee uno located in the centre.
+User: I want a restaurant with good atmosphere and ambiance.","My family and I also had a great night just talking since the view was nice and the atmosphere was pleasant.
+The restaurant does have a great view, so that helped provide some romantic ambiance, and the outdoor dining option was great because it gave us some privacy away from the crowd.","Several reviews highlighted the good atmosphere and ambiance of Caaffe Uno, including the view and outdoor dining options. The view and privacy from the patio are particularly praised.",4,5,5,yes,
+30,"User: Please find a cheap restaurant in the east part of town.
+Service: The Missing Sock is a cheap restaurant in the east part of town.  Would you like their location?
+User: Does it have a good atmosphere?","At the very least the place had a great vibe with good music so the atmosphere felt right.
+The food was of good quality and affordable prices and had a various vegetarian option, i really like the atmosphere","Several reviews highlight a good atmosphere with a great vibe, friendly employees, and enjoyable music. However, some note the location is mediocre and not easy to find.",5,4,3,yes,
